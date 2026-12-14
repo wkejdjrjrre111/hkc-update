@@ -1,0 +1,22 @@
+# 格式：分类|特征（文件名或路径片段，不区分大小写）|说明
+# 分类 1 银狐 2 木马 3 勒索 4 感染型 5 蠕虫
+# 病毒库 1.0.0.1
+1|yinhui|银狐远控命名特征
+1|silverfox|银狐远控命名特征
+1|gh0st|远控木马特征名
+2|svch0st|仿冒系统进程名
+2|scvhost|仿冒系统进程名
+2|trojan|木马命名特征
+2|hacktool|黑客工具命名特征
+3|ransom|勒索命名特征
+3|wannacry|勒索家族名
+3|lockbit|勒索家族名
+4|infected|感染型命名特征
+4|virut|感染型家族名
+5|autorun.inf|U 盘蠕虫自启动载体
+5|worm|蠕虫命名特征
+2|mimikatz|凭据窃取工具
+2|keylog|键盘记录特征
+2|miner|挖矿木马命名特征
+2|xmrig|挖矿程序名
+3|phobos|勒索家族名
