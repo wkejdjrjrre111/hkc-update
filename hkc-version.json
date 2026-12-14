@@ -1,8 +1,9 @@
 {
   "version": "1.0.0Beta",
-  "db": "1.0.0.0",
+  "db": "1.0.0.1",
   "db_date": "2026-12-14",
   "channel": "beta",
-  "notes": "HKC 电脑安全中心更新清单",
-  "download": "https://github.com/wkejdjrjrre111/hkc-update/releases/latest"
+  "db_url": "virusdb.txt",
+  "notes": "病毒库 1.0.0.1：新增挖矿木马、xmrig、phobos 勒索规则",
+  "url": "https://github.com/wkejdjrjrre111/hkc-update/releases"
 }
