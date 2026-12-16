@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0Beta",
+  "version": "1.0.0",
   "db": "1.0.0.1",
-  "db_date": "2026-12-14",
-  "channel": "beta",
+  "db_date": "2026-12-16",
+  "channel": "stable",
   "db_url": "virusdb.txt",
-  "notes": "病毒库 1.0.0.1：新增挖矿木马、xmrig、phobos 勒索规则",
-  "url": "https://github.com/wkejdjrjrre111/hkc-update/releases"
+  "notes": "1.0.0 正式版：新增高级选项（自动检查新版本、开机自启动）、个性化（跟随系统/黑色模式/白色模式、增强细节）、检查更新结果图标与动画、应用图标",
+  "url": "https://wkejdjrjrre111.github.io/hkc/"
 }
